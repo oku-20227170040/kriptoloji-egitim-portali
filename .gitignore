@@ -1,0 +1,17 @@
+# Python (Backend) Gereksizleri
+backend/.venv/
+backend/.env
+backend/__pycache__/
+backend/*.pyc
+
+# Node.js (Frontend) Gereksizleri
+frontend/node_modules/
+frontend/dist/
+frontend/dist-ssr/
+frontend/*.local
+
+# Editör Gereksizleri
+.vscode/
+.idea/
+.DS_Store
+*.suo
